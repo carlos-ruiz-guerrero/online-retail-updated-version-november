@@ -3,3 +3,4 @@
 __pycache__/
 
 online_retail_clean.csv
+data/processed/

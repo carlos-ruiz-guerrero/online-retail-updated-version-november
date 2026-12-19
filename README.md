@@ -167,15 +167,22 @@ A Streamlit dashboard was built to enable interactive exploration of:
 ## Project Structure
 
 ```text
-online-retail-eda-and-ml/
-│
-├── streamlit_app.py
-├── build_dataset.py
-├── create_rfm_dataset.py
+online-retail-updated-version-november/
+├── app/
+│   └── streamlit_app.py
+├── src/
+│   └── online_retail/
+│       ├── data.py
+│       └── rfm.py
+├── scripts/
+│   └── run_pipeline.py
+├── tests/
+├── data/
+│   └── processed/
 ├── customer_rfm.csv
+├── pyproject.toml
 ├── requirements.txt
-├── README.md
-└── .gitignore
+└── README.md
 ```
 
 ---
@@ -185,13 +192,13 @@ online-retail-eda-and-ml/
 Clone the repository:
 
 ```bash
-git clone https://github.com/carlos-ruiz-guerrero/online-retail-eda-and-ml.git
+git clone https://github.com/carlos-ruiz-guerrero/online-retail-updated-version-november.git
 ```
 
 Move to the project directory:
 
 ```bash
-cd online-retail-eda-and-ml
+cd online-retail-updated-version-november
 ```
 
 Install dependencies:
@@ -200,10 +207,22 @@ Install dependencies:
 pip install -r requirements.txt
 ```
 
+Build the cleaned transaction and RFM datasets:
+
+```bash
+python scripts/run_pipeline.py
+```
+
 Run the dashboard:
 
 ```bash
-streamlit run streamlit_app.py
+streamlit run app/streamlit_app.py
+```
+
+Run the tests:
+
+```bash
+pytest
 ```
 
 ---
