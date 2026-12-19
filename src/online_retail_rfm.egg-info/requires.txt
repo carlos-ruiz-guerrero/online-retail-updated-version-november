@@ -1,6 +1,0 @@
-numpy
-pandas
-plotly
-scikit-learn
-streamlit
-ucimlrepo
